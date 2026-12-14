@@ -41,23 +41,25 @@ The analysis covers:
   Daily price volatility.
   Correlation between stocks using heatmaps. Correlation analysis helps identify relationships between stocks and provides insights into potential portfolio diversification.
 
- ## Tools Used 
-  Python – Data analysis and visualization.
-  Jupyter Notebook – Exploratory data analysis and implementation.
-  Pandas – Data manipulation and processing.
-  Seaborn – Statistical data visualization.
-  Plotly – Interactive charts and visualizations.
-  Power BI – Interactive dashboards and company-level analysis.
+# Tools Used 
+* Python – Data analysis and visualization
+* Jupyter Notebook – Exploratory data analysis and implementation
+* Pandas – Data manipulation and processing
+* Seaborn – Statistical data visualization
+* Plotly – Interactive charts and visualizations
+* Power BI – Interactive dashboards and company-level analysis
 
 ## Dataset 
 The project uses S&P 500 stock and ESG data sourced from Kaggle.
+
   Data Source: https://www.kaggle.com/code/rikinzala/s-p-500-esg-stocks-data-2023-24
+  
   The stock price analysis covers daily historical prices from January 2023 to August 2024.
 
 ## Project Deliverables 
-Interactive Power BI dashboard (.pbix) for company profiles and ESG analysis.
-Jupyter Notebook (.ipynb) containing stock price analysis and visualizations.
-Consultation report documenting the analysis and findings.
+* Interactive Power BI dashboard (.pbix) for company profiles and ESG analysis.
+* Jupyter Notebook (.ipynb) containing stock price analysis and visualizations.
+* Consultation report documenting the analysis and findings.
 
 ## Key Takeaways
 This project brings together financial market analysis and corporate sustainability assessment to provide a broader understanding of S&P 500 companies.
