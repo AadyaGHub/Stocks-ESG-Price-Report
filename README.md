@@ -14,7 +14,7 @@ The analysis combines financial and sustainability data to provide insights into
 * Explore correlations between stocks to understand diversification opportunities
 
 ## Key areas of analysis
-### 1. Company Profile Analysis
+#### 1. Company Profile Analysis
 Company data is classified using the Global Industry Classification Standard (GICS).
 Visualizations include:
   Donut Chart – Distribution of companies across sectors.
@@ -33,7 +33,7 @@ Additional analysis includes:
   Number of ESG-related controversies.
   Comparison of companies using ESG percentiles.
 
-### 3. Stock Price Analysis
+#### 3. Stock Price Analysis
 Historical stock prices are analyzed to understand individual and collective stock performance.
 The analysis covers:
   Historical daily stock price movements.
@@ -41,7 +41,7 @@ The analysis covers:
   Daily price volatility.
   Correlation between stocks using heatmaps. Correlation analysis helps identify relationships between stocks and provides insights into potential portfolio diversification.
 
-# Tools Used 
+## Tools Used 
 * Python – Data analysis and visualization
 * Jupyter Notebook – Exploratory data analysis and implementation
 * Pandas – Data manipulation and processing
@@ -65,4 +65,4 @@ The project uses S&P 500 stock and ESG data sourced from Kaggle.
 This project brings together financial market analysis and corporate sustainability assessment to provide a broader understanding of S&P 500 companies.
 It demonstrates how stock price trends, volatility, correlation, and ESG indicators can be explored together to support informed financial research and portfolio analysis.
 
-Note: This project is for educational and analytical purposes only. It does not constitute financial or investment advice.
+*Note: This project is for educational and analytical purposes only. It does not constitute financial or investment advice.*
